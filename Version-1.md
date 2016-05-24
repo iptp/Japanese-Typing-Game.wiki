@@ -87,6 +87,9 @@ The above method reads a **txt** file:
 And return an `ArrayList` of words containing each line as a `Word`, where **あ** and **にほんご** are the
 front parts and **a** and **nihongo** are the back parts.
 
+An example txt file is available:
+###### Right-click and Save-link-as [here](https://github.com/iptp/Japanese-Typing-Game/raw/master/nihongo.txt). Put it inside your projects folder.
+
 <h2 align="center">Words on screen</h2>
 
 For displaying words on screen, let's delete the default `MyWorld` that the Greenfoot creates for us and create a new world from scratch. We can name it `JapaneseTyping`. Then, let's define some global variables for our game, like the **width**, **height**, **cellsize** and **endline** position. Also set the game **speed** to 50.
