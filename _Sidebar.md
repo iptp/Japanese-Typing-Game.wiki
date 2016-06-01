@@ -21,8 +21,6 @@
   - [Speed 1.4](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-2#speed)
   - [Randomness 1.5](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-2#randomness)
   - [Lives 1.6](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-2#lives)
-  - [More words 1.8](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-2#more-words)
-  - [Hiragana or Katakana 1.9](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-2#hiragana-or-katakana)
   - [Conclusion 2.0](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-2#conclusion)
 
 - **[Version 3.0 - Refining graphics and sound](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-3)**
@@ -31,6 +29,7 @@
   - [Music 2.4](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-3#music)
   - [More screens 2.6](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-3#more-screens)
   - [High score 2.8](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-3#high-score)
+  - [Hiragana or Katakana 2.9](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-3#hiragana-or-katakana)
   - [Conclusion 3.0](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-3#conclusion)
 
 - **[Extra 4.0](https://github.com/iptp/Japanese-Typing-Game/wiki/Extra)**

@@ -566,8 +566,11 @@ And that is it for the first version of our game. In this tutorial you have gone
 
 From now on I have some suggestions about what you can try to do to improve the game experience, some of these improvements will be covered in the next versions of the game. For example:
 - Add a score counter and a score for each word.
+    - *<small>You will need to implement a score parameter for each Word and increment it when the user is right</small>*
 - Make the game faster as the score increase.
+    - *<small>Try to get a simple equation that relates the score of the game with the `delay` variable of the Word class</small>*
 - Make the words appear in a random order from the txt file.
+    - *<small>Change the way we use the `wordIndex` variable so that it's aways different, considering the current size of the `list_of_words` array</small>*
 
 In the following versions of our game, the tutorial will not be as detailed as this one but instead will give you
 new ideas of implementation and how you can upgrade our simple game to be even more playable for the user.
