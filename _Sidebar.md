@@ -24,13 +24,6 @@
   - [Conclusion 2.0](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-2#conclusion)
 
 - **[Version 3.0 - Refining graphics and sound](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-3)**
-  - [Introduction 2.1](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-3#introduction)
-  - [Font and color 2.2](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-3#font-and-color)
-  - [Music 2.4](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-3#music)
-  - [More screens 2.6](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-3#more-screens)
-  - [High score 2.8](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-3#high-score)
-  - [Hiragana or Katakana 2.9](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-3#hiragana-or-katakana)
-  - [Conclusion 3.0](https://github.com/iptp/Japanese-Typing-Game/wiki/Version-3#conclusion)
 
 - **[Extra 4.0](https://github.com/iptp/Japanese-Typing-Game/wiki/Extra)**
   - [Dictionary of more used words 3.5](https://github.com/iptp/Japanese-Typing-Game/wiki/Extra#dictionary-of-more-used-words)
